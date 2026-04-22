@@ -1,1 +1,1 @@
-# claw-legacy
+# OpenClaw
